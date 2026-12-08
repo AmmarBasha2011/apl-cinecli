@@ -1,0 +1,20 @@
+{
+  "name": "cinecli",
+  "package": "cinecli",
+  "version": "1.0.0",
+  "title": "مكتبة cinecli — مكتبة cinecli للغة APL للغة APL",
+  "description": "مكتبة cinecli للغة APL. كلمات عربية للغة APL تلف حزمة cinecli.",
+  "entry": "cinecli_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cinecli"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cinecli"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cinecli"
+}
